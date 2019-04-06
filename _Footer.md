@@ -1,0 +1,1 @@
+Wenn du Fragen hast, betrete gernen unseren [Discord Server](https://discord.gg/uskXdVZ).
